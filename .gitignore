@@ -1,0 +1,7 @@
+# Local settings and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.env
+.env.*
+*.log

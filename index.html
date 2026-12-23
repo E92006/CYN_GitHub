@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="سايبر ليرن: منصة عربية للتوعية بالأمن السيبراني وأساسيات الحماية الرقمية.">
+<title>CyberLearn | تعلم الأمن السيبراني</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="topbar">
+ <a href="#home" class="brand"><span class="logo">CL</span><span><b>Cyber<span>Learn</span></b><small>تعلّم. احمِ. تطوّر.</small></span></a>
+ <button class="mobile-menu icon-btn" id="menu" aria-label="القائمة" aria-expanded="false">☰</button>
+ <nav id="nav" aria-label="التنقل الرئيسي">
+  <a href="#home" data-tab="home">الرئيسية</a><a href="#learn" data-tab="learn">مسار التعلم</a><a href="#practice" data-tab="practice">المحاكاة</a><a href="#quiz" data-tab="quiz">الاختبارات</a><a href="#glossary" data-tab="glossary">المصطلحات</a>
+ </nav>
+ <button id="theme" class="icon-btn" aria-label="تبديل المظهر" title="تبديل المظهر">☀</button>
+</header>
+<main id="main" tabindex="-1">
+<section id="home" class="page">
+ <div class="hero">
+  <div class="hero-content"><div class="eyebrow"><span class="live-dot"></span> منصة التوعية الرقمية</div><h1>كن أكثر وعيًا.<br><em>وكن أكثر أمانًا.</em></h1><p>تعلّم أساسيات الأمن السيبراني باللغة العربية، ودرّب نفسك على اتخاذ قرارات آمنة في حياتك الرقمية.</p><div class="actions"><a class="btn primary" href="#learn">ابدأ التعلم ←</a><a class="btn secondary" href="#practice">جرّب المحاكاة</a></div></div>
+  <div class="hero-visual" aria-label="تصميم بصري للحماية الرقمية"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="shield"><div class="check">✓</div></div><span class="chip chip-a">MFA <i></i></span><span class="chip chip-b">Privacy <i></i></span><span class="chip chip-c">Safety <i></i></span><span class="visual-label">DIGITAL DEFENSE / 001</span></div>
+ </div>
+ <div class="stats"><article><span>الدروس المكتملة</span><strong id="home-complete">0 / 6</strong><div class="progress"><i id="home-bar"></i></div></article><article><span>أفضل نتيجة للاختبار</span><strong id="home-score">—</strong><small>اختبار المعرفة الأمنية</small></article><article><span>المحاكاة المكتملة</span><strong id="home-scenarios">0 / 3</strong><small>مواقف من الحياة الرقمية</small></article></div>
+ <div class="section-head"><div><h2>مسار التعلم</h2><p>ابدأ بالمفاهيم الأساسية، ثم اختبر معرفتك.</p></div><a class="text-link" href="#learn">جميع الدروس ←</a></div>
+ <div id="featured" class="cards"></div>
+ <div class="callout"><div><h2>هل تستطيع تمييز الرسائل المشبوهة؟</h2><p>تدرّب على اتخاذ القرار الصحيح دون التعامل مع أي نظام حقيقي.</p></div><a class="btn secondary" href="#practice">ابدأ المحاكاة ←</a></div>
+</section>
+<section id="learn" class="page" hidden><div class="section-head"><div><div class="eyebrow">LEARNING PATH</div><h1>مسار التعلم</h1><p>ست وحدات تأسيسية للحماية الرقمية.</p></div><span class="pill" id="learn-count">0 مكتمل</span></div><div id="lesson-list" class="cards"></div><article id="lesson-detail" class="panel lesson-detail" hidden></article></section>
+<section id="practice" class="page" hidden><div class="section-head"><div><div class="eyebrow">SAFE PRACTICE</div><h1>محاكاة المواقف الأمنية</h1><p>اختر الإجراء الأكثر أمانًا في كل موقف افتراضي.</p></div><span class="pill" id="practice-count">1 / 3</span></div><article class="panel" id="scenario"></article></section>
+<section id="quiz" class="page" hidden><div class="section-head"><div><div class="eyebrow">KNOWLEDGE CHECK</div><h1>اختبار المعرفة الأمنية</h1><p>ثمانية أسئلة لتقييم فهمك للمفاهيم الأساسية.</p></div></div><article id="quiz-box" class="panel"></article></section>
+<section id="glossary" class="page" hidden><div class="section-head"><div><div class="eyebrow">GLOSSARY</div><h1>قاموس المصطلحات</h1><p>مصطلحات إنجليزية مع شرح عربي واضح.</p></div></div><label for="search" class="search-label">ابحث عن مصطلح</label><input id="search" class="search" placeholder="مثل: MFA أو التصيد..." type="search"><div id="glossary-list" class="glossary"></div></section>
+</main>
+<footer><div class="brand footer-brand"><span class="logo">CL</span><b>CyberLearn</b></div><span>مشروع تعليمي للتوعية بالأمن السيبراني · الإصدار 1.0</span><button id="reset" class="text-link">إعادة ضبط التقدم</button></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
